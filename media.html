@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сніговий барс — Галерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Галерея та зворотний зв'язок</h1>
+        <p>Фото, відео та міні-опитування</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="facts.html">Характеристики та факти</a></li>
+            <li><a href="media.html" class="active">Галерея та відгук</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Фото та відео</h2>
+            <div class="gallery">
+                <img src="snow1.jpg" alt="Барс на скелі">
+                <img src="snow2.jpg" alt="Портрет снігового барса">
+            </div>
+
+            <h3>Відео про снігового барса</h3>
+            <video controls width="100%">
+                <source src="video.mp4" type="video/mp4">
+                Ваш браузер не підтримує відео.
+            </video>
+        </section>
+
+        <aside>
+            <h3>Залиш відгук про сайт</h3>
+            <form onsubmit="return sendForm(event)">
+                <label for="name">Твоє ім'я:</label>
+                <input type="text" id="name" placeholder="Введи ім'я" required>
+
+                <label for="like">Чи сподобався сайт?</label>
+                <select id="like">
+                    <option>Так, дуже!</option>
+                    <option>Непогано</option>
+                    <option>Можна краще</option>
+                </select>
+
+                <label for="comment">Коментар:</label>
+                <textarea id="comment" rows="3" placeholder="Напиши щось..."></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+            <p id="form-result"></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 Учнівський проєкт з інформатики | Тема: «Сніговий барс»</p>
+    </footer>
+
+    <script>
+        function sendForm(event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value;
+            document.getElementById("form-result").innerText = "Дякую, " + name + "! Твій відгук збережено.";
+            return false;
+        }
+    </script>
+
+</body>
+</html>
