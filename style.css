@@ -1,0 +1,136 @@
+/* Загальні стилі та шрифти */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef5f9;
+    color: #222;
+}
+
+/* Шапка сайту */
+header {
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Меню навігації */
+nav {
+    background-color: #1f2d3a;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #4ca1af;
+}
+
+/* Основна сітка (контент + бічна панель) */
+main {
+    display: flex;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    flex: 3;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+aside {
+    flex: 1;
+    background-color: #dcebf2;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Картинки */
+.main-img {
+    width: 100%;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.gallery {
+    display: flex;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 48%;
+    border-radius: 6px;
+}
+
+/* Таблиця */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #99b8c7;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #4ca1af;
+    color: white;
+}
+
+/* Форма та кнопки */
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4ca1af;
+}
+
+/* Підвал */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 20px;
+}
