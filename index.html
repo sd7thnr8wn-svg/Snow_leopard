@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сніговий барс — Головна</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Сніговий барс (Ірбіс)</h1>
+        <p>Граціозний господар високогір'я</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Головна</a></li>
+            <li><a href="facts.html">Характеристики та факти</a></li>
+            <li><a href="media.html">Галерея та відгук</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Хто такий сніговий барс?</h2>
+            <p>
+                <b>Сніговий барс</b> (або ірбіс) — це великий хижий ссавець з родини котячих,
+                який живе у високих горах Центральної Азії. Він чудово пристосований до холоду
+                завдяки густому хутру та широким лапам.
+            </p>
+            <img src="snow1.jpg" alt="Сніговий барс у горах" class="main-img">
+
+            <h3>Основні риси ірбіса:</h3>
+            <ul>
+                <li>Має дуже довгий і пухнастий хвіст для рівноваги.</li>
+                <li>Вміє стрибати у довжину до 15 метрів.</li>
+                <li>Не вміє гарчати, як лев чи тигр, а лише муркоче або шипить.</li>
+                <li>Занесений до Червоної книги як вразливий вид.</li>
+            </ul>
+        </section>
+
+        <aside>
+            <h3>Швидка довідка</h3>
+            <p><b>Де живе:</b> Гімалаї, Алтай, Тянь-Шань.</p>
+            <p><b>Статус:</b> під охороною.</p>
+            <button onclick="showFact()">Цікавий факт</button>
+            <p id="random-fact"></p>
+            <hr>
+            <p>Більше про захист тварин можна прочитати на
+                <a href="https://uk.wikipedia.org/wiki/%D0%A1%D0%BD%D1%96%D0%B3%D0%BE%D0%B2%D0%B8%D0%B9_%D0%B1%D0%B0%D1%80%D1%81" target="_blank">Вікіпедії</a>.
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 Учнівський проєкт з інформатики | Тема: «Сніговий барс»</p>
+    </footer>
+
+    <script>
+        function showFact() {
+            const facts = [
+                "Сніговий барс використовує свій хвіст як шарф, щоб зігрівати ніс уві сні!",
+                "На одну тварину може припадати до 1000 км² гірської території.",
+                "Подушечки лап ірбіса вкриті хутром, тому він не мерзне на снігу."
+            ];
+            const text = facts[Math.floor(Math.random() * facts.length)];
+            document.getElementById("random-fact").innerText = text;
+        }
+    </script>
+
+</body>
+</html>
